@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> responsive flex</title>
+
+    <style>
+
+        .container{
+            display: flex;
+            gap: 30px;
+            flex-direction: row;
+
+        }
+
+        .box{
+            background-color: teal;
+            padding: 20px;
+            border-radius: 10px;
+            color: white;
+        }
+        .container-items{
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+
+        }
+        .items{
+            background:palevioletred;
+            width: 100px;
+            padding: 10px;
+
+        }
+
+        @media screen and (max-width:576px){
+            body{
+                background: rebeccapurple;
+            }
+            .container{
+                display: flex;
+                flex-direction: column;
+            }
+            .items{
+            width: 100%;
+
+        }
+
+        }
+    </style>
+</head>
+<body>
+    <h2>lets explore flex</h2>
+   <div class="container">
+     <div class="box">
+        <h3>box-1</h3>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eos nam ab fugit illum ex esse nobis nesciunt corrupti fugiat mollitia ullam numquam neque aut itaque ducimus inventore expedita, impedit quasi quam ratione dolorem ut similique repellat? Adipisci laudantium sequi magnam mollitia officia. Voluptates similique soluta reiciendis! Numquam dolores reprehenderit at repellat magni provident consectetur ullam, quidem unde doloribus vero temporibus.</p>
+    </div>
+    <div class="box">
+        <h3>box-2</h3>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eos nam ab fugit illum ex esse nobis nesciunt corrupti fugiat mollitia ullam numquam neque aut itaque ducimus inventore expedita, impedit quasi quam ratione dolorem ut similique repellat? Adipisci laudantium sequi magnam mollitia officia. Voluptates similique soluta reiciendis! Numquam dolores reprehenderit at repellat magni provident consectetur ullam, quidem unde doloribus vero temporibus.</p>
+    </div>
+
+   </div>
+    
+
+   <div class="container-items">
+    <div class="items">box1</div>
+    <div class="items">box2</div>
+    <div class="items">box3</div>
+    <div class="items">box4</div>
+    <div class="items">box5</div>
+    <div class="items">box6</div>
+    <div class="items">box7</div>
+    <div class="items">box8</div>
+    <div class="items">box9</div>
+    <div class="items">box10</div>
+    <div class="items">box11</div>
+    <div class="items">box12</div>
+    <div class="items">box13</div>
+    <div class="items">box14</div>
+    <div class="items">box15</div>
+    <div class="items">box16</div>
+    <div class="items">box17</div>
+    <div class="items">box18</div>
+    <div class="items">box19</div>
+    <div class="items">box20</div>
+   </div>
+
+</body>
+</html>
